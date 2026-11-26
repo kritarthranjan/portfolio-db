@@ -2459,4 +2459,4 @@ setTimeout(() => {
 
 // console.log('Enhanced Admin Dashboard JavaScript with Complete Edit and Delete System loaded successfully');
 // console.log('Current Date/Time:', '2025-06-28 20:23:16 UTC');
-// console.log('Current User:', 'Kritarth123-prince');
+// console.log('Current User:', 'kritarthranjan');

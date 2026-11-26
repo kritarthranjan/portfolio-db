@@ -752,7 +752,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
 }
 
 // Get current time
-$currentUser = $_SESSION['admin_user'] ?? 'Kritarth123-prince';
+$currentUser = $_SESSION['admin_user'] ?? 'kritarthranjan';
 $currentTime = new DateTime('2025-06-28 20:12:45', new DateTimeZone('UTC'));
 ?>
 
